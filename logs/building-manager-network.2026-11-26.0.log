@@ -1,0 +1,474 @@
+2026-11-26 10:18:24.941 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [,] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7h39m25s237ms680µs400ns).
+2026-11-26 18:15:04.759 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085b0866870dfb47d5640e50817eb8,b9b24953933a9447] - Loading dashboard history for user 1
+2026-11-26 18:15:04.759 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085b081f01cb631ad163d049da7943,1b6dd7157dc5ea50] -   Loading dashboard for user 1
+2026-11-26 18:15:04.772 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085b081f01cb631ad163d049da7943,1b6dd7157dc5ea50] - Selected OWNER apartment 1
+2026-11-26 18:15:04.774 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085b081f01cb631ad163d049da7943,1b6dd7157dc5ea50] - Last statement = 17 (2026-10)
+2026-11-26 18:15:04.783 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085b081f01cb631ad163d049da7943,1b6dd7157dc5ea50] - Found 1 allocations for apartment 1
+2026-11-26 18:15:04.783 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085b081f01cb631ad163d049da7943,1b6dd7157dc5ea50] - Final amount due: 19.46
+2026-11-26 18:15:04.793 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b08ecad3cbe24a42934f8b6ce99,3719cfd58984b016] -   Loading dashboard for user 1
+2026-11-26 18:15:04.798 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b08ecad3cbe24a42934f8b6ce99,3719cfd58984b016] - Selected OWNER apartment 1
+2026-11-26 18:15:04.799 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b08ecad3cbe24a42934f8b6ce99,3719cfd58984b016] - Last statement = 17 (2026-10)
+2026-11-26 18:15:04.803 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b08ecad3cbe24a42934f8b6ce99,3719cfd58984b016] - Found 1 allocations for apartment 1
+2026-11-26 18:15:04.803 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b08ecad3cbe24a42934f8b6ce99,3719cfd58984b016] - Final amount due: 19.46
+2026-11-26 18:15:04.833 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085b084fb572921f6bbff7dacf06a1,6ab0fdf3c3e399d8] - Loading dashboard history for user 1
+2026-11-26 18:16:59.428 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085b7b21a6de75b5c0ce6c0097036c,38233d07ed5dbd4d] - Loading dashboard history for user 1
+2026-11-26 18:16:59.428 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085b7b816bf66dabaa4f040d53bfea,5f7ca8ae2277b35d] -   Loading dashboard for user 1
+2026-11-26 18:16:59.432 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085b7b816bf66dabaa4f040d53bfea,5f7ca8ae2277b35d] - Selected OWNER apartment 1
+2026-11-26 18:16:59.434 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085b7b816bf66dabaa4f040d53bfea,5f7ca8ae2277b35d] - Last statement = 17 (2026-10)
+2026-11-26 18:16:59.435 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085b7b816bf66dabaa4f040d53bfea,5f7ca8ae2277b35d] - Found 1 allocations for apartment 1
+2026-11-26 18:16:59.436 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085b7b816bf66dabaa4f040d53bfea,5f7ca8ae2277b35d] - Final amount due: 19.46
+2026-11-26 18:16:59.451 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b7bc1bb76ae9848d9827c6d9088,c74017e9ceb39d90] -   Loading dashboard for user 1
+2026-11-26 18:16:59.456 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b7bc1bb76ae9848d9827c6d9088,c74017e9ceb39d90] - Selected OWNER apartment 1
+2026-11-26 18:16:59.457 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b7bc1bb76ae9848d9827c6d9088,c74017e9ceb39d90] - Last statement = 17 (2026-10)
+2026-11-26 18:16:59.458 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b7bc1bb76ae9848d9827c6d9088,c74017e9ceb39d90] - Found 1 allocations for apartment 1
+2026-11-26 18:16:59.458 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085b7bc1bb76ae9848d9827c6d9088,c74017e9ceb39d90] - Final amount due: 19.46
+2026-11-26 18:16:59.464 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085b7b0608f6943ddebbc151728d73,eac2f4e0da632389] - Loading dashboard history for user 1
+2026-11-26 18:17:15.248 [http-nio-8080-exec-7] INFO  c.buildingmanager.email.SmsService [6b085b8b1015e25b1b9405a33d5815f0,26ae1203bb5b0839] - [SMS-STUB] Προς 69321458785 (Pantelis Theodosiou): Νέο γεγονός στο ημερολόγιο: test1
+2026-11-26 18:17:15.469 [task-1] ERROR o.s.a.i.SimpleAsyncUncaughtExceptionHandler [,] - Unexpected exception occurred invoking async method: public void com.buildingmanager.email.EmailService.sendNotificationEmail(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.util.Map) throws jakarta.mail.MessagingException
+org.springframework.mail.MailSendException: Mail server connection failed. Failed messages: org.eclipse.angus.mail.util.MailConnectException: Couldn't connect to host, port: localhost, 1025; timeout -1;
+  nested exception is:
+	java.net.ConnectException: Connection refused: connect
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:410)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:350)
+	at org.springframework.mail.javamail.JavaMailSender.send(JavaMailSender.java:101)
+	at com.buildingmanager.email.EmailService.sendNotificationEmail(EmailService.java:148)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.AsyncExecutionInterceptor.lambda$invoke$0(AsyncExecutionInterceptor.java:113)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: org.eclipse.angus.mail.util.MailConnectException: Couldn't connect to host, port: localhost, 1025; timeout -1
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2243)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:729)
+	at jakarta.mail.Service.connect(Service.java:345)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399)
+	... 14 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: connect
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:589)
+	at java.base/sun.nio.ch.Net.connect(Net.java:578)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:760)
+	at java.base/java.net.Socket.connect(Socket.java:695)
+	at org.eclipse.angus.mail.util.SocketFetcher.createSocket(SocketFetcher.java:368)
+	at org.eclipse.angus.mail.util.SocketFetcher.getSocket(SocketFetcher.java:243)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2193)
+	... 18 common frames omitted
+2026-11-26 18:17:36.808 [http-nio-8080-exec-9] INFO  c.buildingmanager.email.SmsService [6b085ba0432598567305f28cf20f6d4f,ec0f62bbb8c83eb5] - [SMS-STUB] Προς 69321458785 (Pantelis Theodosiou): Νέο γεγονός στο ημερολόγιο: test2
+2026-11-26 18:17:36.811 [task-2] ERROR o.s.a.i.SimpleAsyncUncaughtExceptionHandler [,] - Unexpected exception occurred invoking async method: public void com.buildingmanager.email.EmailService.sendNotificationEmail(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.util.Map) throws jakarta.mail.MessagingException
+org.springframework.mail.MailSendException: Mail server connection failed. Failed messages: org.eclipse.angus.mail.util.MailConnectException: Couldn't connect to host, port: localhost, 1025; timeout -1;
+  nested exception is:
+	java.net.ConnectException: Connection refused: connect
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:410)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:350)
+	at org.springframework.mail.javamail.JavaMailSender.send(JavaMailSender.java:101)
+	at com.buildingmanager.email.EmailService.sendNotificationEmail(EmailService.java:148)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.AsyncExecutionInterceptor.lambda$invoke$0(AsyncExecutionInterceptor.java:113)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: org.eclipse.angus.mail.util.MailConnectException: Couldn't connect to host, port: localhost, 1025; timeout -1
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2243)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:729)
+	at jakarta.mail.Service.connect(Service.java:345)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399)
+	... 14 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: connect
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:589)
+	at java.base/sun.nio.ch.Net.connect(Net.java:578)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:760)
+	at java.base/java.net.Socket.connect(Socket.java:695)
+	at org.eclipse.angus.mail.util.SocketFetcher.createSocket(SocketFetcher.java:368)
+	at org.eclipse.angus.mail.util.SocketFetcher.getSocket(SocketFetcher.java:243)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2193)
+	... 18 common frames omitted
+2026-11-26 18:17:46.573 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085baa0e8cb70202cff549a22b01c6,d368e61a34b45005] -   Loading dashboard for user 1
+2026-11-26 18:17:46.573 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085baae20e16a019dcf3859aae281e,7ae3a577180c3c93] - Loading dashboard history for user 1
+2026-11-26 18:17:46.578 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085baa0e8cb70202cff549a22b01c6,d368e61a34b45005] - Selected OWNER apartment 1
+2026-11-26 18:17:46.579 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085baa0e8cb70202cff549a22b01c6,d368e61a34b45005] - Last statement = 17 (2026-10)
+2026-11-26 18:17:46.581 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085baa0e8cb70202cff549a22b01c6,d368e61a34b45005] - Found 1 allocations for apartment 1
+2026-11-26 18:17:46.581 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085baa0e8cb70202cff549a22b01c6,d368e61a34b45005] - Final amount due: 19.46
+2026-11-26 18:17:46.598 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085baaf168f0e19b9e0f0b81c56629,7901da966493fe63] -   Loading dashboard for user 1
+2026-11-26 18:17:46.602 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085baaf168f0e19b9e0f0b81c56629,7901da966493fe63] - Selected OWNER apartment 1
+2026-11-26 18:17:46.603 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085baaf168f0e19b9e0f0b81c56629,7901da966493fe63] - Last statement = 17 (2026-10)
+2026-11-26 18:17:46.605 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085baaf168f0e19b9e0f0b81c56629,7901da966493fe63] - Found 1 allocations for apartment 1
+2026-11-26 18:17:46.605 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085baaf168f0e19b9e0f0b81c56629,7901da966493fe63] - Final amount due: 19.46
+2026-11-26 18:17:46.627 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085baad3912cc33111c1f6a3a240cf,8494c979034eafd9] - Loading dashboard history for user 1
+2026-11-26 18:20:53.972 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085c65efa9ee66d4f1a813859a73b7,d1a2f7b04b613cef] -   Loading dashboard for user 1
+2026-11-26 18:20:53.972 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b085c655a5ed5dc312f94353030dcec,73604ddde8017b40] - Loading dashboard history for user 1
+2026-11-26 18:20:53.975 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085c65efa9ee66d4f1a813859a73b7,d1a2f7b04b613cef] - Selected OWNER apartment 1
+2026-11-26 18:20:53.976 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085c65efa9ee66d4f1a813859a73b7,d1a2f7b04b613cef] - Last statement = 17 (2026-10)
+2026-11-26 18:20:53.978 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085c65efa9ee66d4f1a813859a73b7,d1a2f7b04b613cef] - Found 1 allocations for apartment 1
+2026-11-26 18:20:53.978 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085c65efa9ee66d4f1a813859a73b7,d1a2f7b04b613cef] - Final amount due: 19.46
+2026-11-26 18:20:53.993 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c65889a0c82e1ea481e991ffa00,282578b494843f14] -   Loading dashboard for user 1
+2026-11-26 18:20:53.998 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c65889a0c82e1ea481e991ffa00,282578b494843f14] - Selected OWNER apartment 1
+2026-11-26 18:20:53.999 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c65889a0c82e1ea481e991ffa00,282578b494843f14] - Last statement = 17 (2026-10)
+2026-11-26 18:20:54.000 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c65889a0c82e1ea481e991ffa00,282578b494843f14] - Found 1 allocations for apartment 1
+2026-11-26 18:20:54.001 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c65889a0c82e1ea481e991ffa00,282578b494843f14] - Final amount due: 19.46
+2026-11-26 18:20:54.010 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085c663f8a3ea5f7e551e7e8b5f26e,3a5290d760d3f532] - Loading dashboard history for user 1
+2026-11-26 18:21:16.790 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c7cd6912c8dcb79a2e87d050850,4b3a0c638d51a038] -   Loading dashboard for user 1
+2026-11-26 18:21:16.796 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c7cd6912c8dcb79a2e87d050850,4b3a0c638d51a038] - Selected OWNER apartment 1
+2026-11-26 18:21:16.797 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c7cd6912c8dcb79a2e87d050850,4b3a0c638d51a038] - Last statement = 17 (2026-10)
+2026-11-26 18:21:16.798 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085c7c024063912ff5a1996b6c92b4,ad2be69585c9c69a] - Loading dashboard history for user 1
+2026-11-26 18:21:16.801 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c7cd6912c8dcb79a2e87d050850,4b3a0c638d51a038] - Found 1 allocations for apartment 1
+2026-11-26 18:21:16.801 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085c7cd6912c8dcb79a2e87d050850,4b3a0c638d51a038] - Final amount due: 19.46
+2026-11-26 18:21:16.843 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085c7ceb46d36837327bfa7925c6d3,2463c0b4ba8a4f39] -   Loading dashboard for user 1
+2026-11-26 18:21:16.850 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085c7ceb46d36837327bfa7925c6d3,2463c0b4ba8a4f39] - Selected OWNER apartment 1
+2026-11-26 18:21:16.852 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085c7ceb46d36837327bfa7925c6d3,2463c0b4ba8a4f39] - Last statement = 17 (2026-10)
+2026-11-26 18:21:16.855 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085c7ceb46d36837327bfa7925c6d3,2463c0b4ba8a4f39] - Found 1 allocations for apartment 1
+2026-11-26 18:21:16.855 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085c7ceb46d36837327bfa7925c6d3,2463c0b4ba8a4f39] - Final amount due: 19.46
+2026-11-26 18:21:16.855 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085c7c5b39730cf6c2d74bcf176bd6,28cfcc72100b936e] - Loading dashboard history for user 1
+2026-11-26 18:22:16.337 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085cb8bd5aa2d0ea405822966ddfe9,a8e18fb02f61d2d0] -   Loading dashboard for user 1
+2026-11-26 18:22:16.340 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085cb842c68955ec061032264a8c84,9276d0a97296e8e0] - Loading dashboard history for user 1
+2026-11-26 18:22:16.342 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085cb8bd5aa2d0ea405822966ddfe9,a8e18fb02f61d2d0] - Selected OWNER apartment 1
+2026-11-26 18:22:16.343 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085cb8bd5aa2d0ea405822966ddfe9,a8e18fb02f61d2d0] - Last statement = 17 (2026-10)
+2026-11-26 18:22:16.345 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085cb8bd5aa2d0ea405822966ddfe9,a8e18fb02f61d2d0] - Found 1 allocations for apartment 1
+2026-11-26 18:22:16.345 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085cb8bd5aa2d0ea405822966ddfe9,a8e18fb02f61d2d0] - Final amount due: 19.46
+2026-11-26 18:22:16.355 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085cb89b6ad927994b814956147b35,5a5ce2a1642839b8] -   Loading dashboard for user 1
+2026-11-26 18:22:16.359 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085cb89b6ad927994b814956147b35,5a5ce2a1642839b8] - Selected OWNER apartment 1
+2026-11-26 18:22:16.361 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085cb89b6ad927994b814956147b35,5a5ce2a1642839b8] - Last statement = 17 (2026-10)
+2026-11-26 18:22:16.362 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085cb89b6ad927994b814956147b35,5a5ce2a1642839b8] - Found 1 allocations for apartment 1
+2026-11-26 18:22:16.362 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085cb89b6ad927994b814956147b35,5a5ce2a1642839b8] - Final amount due: 19.46
+2026-11-26 18:22:16.376 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085cb8d45b39556545d845393607ab,7d442598b733e0aa] - Loading dashboard history for user 1
+2026-11-26 18:23:28.184 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085d00d491c26a426e1094b6bdd995,a69ff6c4df7da692] - Loading dashboard history for user 1
+2026-11-26 18:23:28.185 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085d00874c855700b6e09c357e4da7,692485e21b254ddc] -   Loading dashboard for user 1
+2026-11-26 18:23:28.188 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085d00874c855700b6e09c357e4da7,692485e21b254ddc] - Selected OWNER apartment 1
+2026-11-26 18:23:28.189 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085d00874c855700b6e09c357e4da7,692485e21b254ddc] - Last statement = 17 (2026-10)
+2026-11-26 18:23:28.190 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085d00874c855700b6e09c357e4da7,692485e21b254ddc] - Found 1 allocations for apartment 1
+2026-11-26 18:23:28.190 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085d00874c855700b6e09c357e4da7,692485e21b254ddc] - Final amount due: 19.46
+2026-11-26 18:23:28.198 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085d00005a851f8e7d1f9243aae255,4d84c202d2eab5a4] -   Loading dashboard for user 1
+2026-11-26 18:23:28.202 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085d00005a851f8e7d1f9243aae255,4d84c202d2eab5a4] - Selected OWNER apartment 1
+2026-11-26 18:23:28.204 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085d00005a851f8e7d1f9243aae255,4d84c202d2eab5a4] - Last statement = 17 (2026-10)
+2026-11-26 18:23:28.205 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085d00005a851f8e7d1f9243aae255,4d84c202d2eab5a4] - Found 1 allocations for apartment 1
+2026-11-26 18:23:28.205 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085d00005a851f8e7d1f9243aae255,4d84c202d2eab5a4] - Final amount due: 19.46
+2026-11-26 18:23:28.219 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085d0028490166385e57630f206970,42bc07b85b4ca75f] - Loading dashboard history for user 1
+2026-11-26 18:23:49.558 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085d1562c5f099c6704d6ac3d3c3dd,3612ac530701e727] -   Loading dashboard for user 1
+2026-11-26 18:23:49.558 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085d15d3df087b9cdd7e181413185e,56b53639898e1f5e] - Loading dashboard history for user 1
+2026-11-26 18:23:49.561 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085d1562c5f099c6704d6ac3d3c3dd,3612ac530701e727] - Selected OWNER apartment 1
+2026-11-26 18:23:49.562 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085d1562c5f099c6704d6ac3d3c3dd,3612ac530701e727] - Last statement = 17 (2026-10)
+2026-11-26 18:23:49.563 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085d1562c5f099c6704d6ac3d3c3dd,3612ac530701e727] - Found 1 allocations for apartment 1
+2026-11-26 18:23:49.563 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085d1562c5f099c6704d6ac3d3c3dd,3612ac530701e727] - Final amount due: 19.46
+2026-11-26 18:23:49.569 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085d1596bb143141d9003fed03282c,1b68399de3016960] -   Loading dashboard for user 1
+2026-11-26 18:23:49.572 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085d1596bb143141d9003fed03282c,1b68399de3016960] - Selected OWNER apartment 1
+2026-11-26 18:23:49.573 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085d1596bb143141d9003fed03282c,1b68399de3016960] - Last statement = 17 (2026-10)
+2026-11-26 18:23:49.574 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085d1596bb143141d9003fed03282c,1b68399de3016960] - Found 1 allocations for apartment 1
+2026-11-26 18:23:49.574 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085d1596bb143141d9003fed03282c,1b68399de3016960] - Final amount due: 19.46
+2026-11-26 18:23:49.589 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085d15fbf15c96e1f818f7fa087cc3,d91313de9104a9ab] - Loading dashboard history for user 1
+2026-11-26 18:26:40.143 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085dc0167fbf3478ccf3c9bb0abd2b,5c8345689c6e9a49] -   Loading dashboard for user 1
+2026-11-26 18:26:40.146 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085dc0167fbf3478ccf3c9bb0abd2b,5c8345689c6e9a49] - Selected OWNER apartment 1
+2026-11-26 18:26:40.147 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085dc0167fbf3478ccf3c9bb0abd2b,5c8345689c6e9a49] - Last statement = 17 (2026-10)
+2026-11-26 18:26:40.147 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b085dc0df08e1df47d7b51b79e6fde9,6402a45a10f8aaad] - Loading dashboard history for user 1
+2026-11-26 18:26:40.148 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085dc0167fbf3478ccf3c9bb0abd2b,5c8345689c6e9a49] - Found 1 allocations for apartment 1
+2026-11-26 18:26:40.148 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085dc0167fbf3478ccf3c9bb0abd2b,5c8345689c6e9a49] - Final amount due: 19.46
+2026-11-26 18:26:40.157 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085dc08365adcabbf3ce60f6e7484b,476dc37fe0cb173e] -   Loading dashboard for user 1
+2026-11-26 18:26:40.160 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085dc08365adcabbf3ce60f6e7484b,476dc37fe0cb173e] - Selected OWNER apartment 1
+2026-11-26 18:26:40.161 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085dc08365adcabbf3ce60f6e7484b,476dc37fe0cb173e] - Last statement = 17 (2026-10)
+2026-11-26 18:26:40.162 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085dc08365adcabbf3ce60f6e7484b,476dc37fe0cb173e] - Found 1 allocations for apartment 1
+2026-11-26 18:26:40.162 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085dc08365adcabbf3ce60f6e7484b,476dc37fe0cb173e] - Final amount due: 19.46
+2026-11-26 18:26:40.175 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085dc029abfc61242fe97f0c6390e2,9334495ed011acc8] - Loading dashboard history for user 1
+2026-11-26 18:27:08.902 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085ddc275d927b2cfdf035ce8119c0,585bc26dfa3f5d52] -   Loading dashboard for user 14
+2026-11-26 18:27:08.902 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085ddcfb64457c6ff849f1a0e66b6e,bb80216d541ec8e7] - Loading dashboard history for user 14
+2026-11-26 18:27:08.904 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b085ddcfb64457c6ff849f1a0e66b6e,bb80216d541ec8e7] - User 14 has no apartment -> empty history
+2026-11-26 18:27:08.904 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b085ddc275d927b2cfdf035ce8119c0,585bc26dfa3f5d52] - User 14 has no apartment
+2026-11-26 18:27:08.910 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b085ddc22d2028bd6a7fce57f6d70e3,1203656e5fab2eff] -   Loading dashboard for user 14
+2026-11-26 18:27:08.910 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085ddce5372c815d34633b92574a47,2d628ba2ff5e8720] - Loading dashboard history for user 14
+2026-11-26 18:27:08.912 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b085ddc22d2028bd6a7fce57f6d70e3,1203656e5fab2eff] - User 14 has no apartment
+2026-11-26 18:27:08.912 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b085ddce5372c815d34633b92574a47,2d628ba2ff5e8720] - User 14 has no apartment -> empty history
+2026-11-26 18:27:21.054 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085de937330d2e9a42302d4eb875f0,903b71edb6481a2f] -   Loading dashboard for user 14
+2026-11-26 18:27:21.054 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085de9a594be40454dc39b4108bd97,0823838ad945eb13] - Loading dashboard history for user 14
+2026-11-26 18:27:21.056 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b085de937330d2e9a42302d4eb875f0,903b71edb6481a2f] - User 14 has no apartment
+2026-11-26 18:27:21.056 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b085de9a594be40454dc39b4108bd97,0823838ad945eb13] - User 14 has no apartment -> empty history
+2026-11-26 18:27:21.061 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b085de9db875c2b5cc9fad2fa06479c,cb96c6bdf71da241] -   Loading dashboard for user 14
+2026-11-26 18:27:21.062 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085de9a26c2887fd96b1e4a872bac2,ce3be46703ed6ce8] - Loading dashboard history for user 14
+2026-11-26 18:27:21.063 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b085de9db875c2b5cc9fad2fa06479c,cb96c6bdf71da241] - User 14 has no apartment
+2026-11-26 18:27:21.063 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b085de9a26c2887fd96b1e4a872bac2,ce3be46703ed6ce8] - User 14 has no apartment -> empty history
+2026-11-26 18:28:12.929 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085e1c39f9ffc82586fe4365c32c40,cd4d7f1f97dbdd85] -   Loading dashboard for user 14
+2026-11-26 18:28:12.929 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085e1c7e2993dd04740cb73aef4f0e,06fa726bf9cf86fb] - Loading dashboard history for user 14
+2026-11-26 18:28:12.931 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b085e1c7e2993dd04740cb73aef4f0e,06fa726bf9cf86fb] - User 14 has no apartment -> empty history
+2026-11-26 18:28:12.931 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b085e1c39f9ffc82586fe4365c32c40,cd4d7f1f97dbdd85] - User 14 has no apartment
+2026-11-26 18:28:12.936 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085e1c99e4f15436a57b8cabd96905,19547d483f43e219] - Loading dashboard history for user 14
+2026-11-26 18:28:12.936 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b085e1c90774447a68282756c925455,d4d5caf2fd154c42] -   Loading dashboard for user 14
+2026-11-26 18:28:12.937 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b085e1c99e4f15436a57b8cabd96905,19547d483f43e219] - User 14 has no apartment -> empty history
+2026-11-26 18:28:12.937 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b085e1c90774447a68282756c925455,d4d5caf2fd154c42] - User 14 has no apartment
+2026-11-26 18:32:19.820 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085f13ce990aa6ed05e9fc0197fddf,9f7429c1d132eb7d] -   Loading dashboard for user 14
+2026-11-26 18:32:19.820 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b085f13da39be96c930f6fbbcc8f55a,cc2c6cbc6e06c72a] - Loading dashboard history for user 14
+2026-11-26 18:32:19.822 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b085f13da39be96c930f6fbbcc8f55a,cc2c6cbc6e06c72a] - User 14 has no apartment -> empty history
+2026-11-26 18:32:19.822 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b085f13ce990aa6ed05e9fc0197fddf,9f7429c1d132eb7d] - User 14 has no apartment
+2026-11-26 18:32:19.829 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085f131c494a6e109ea1bb0d6b3f8a,f0515aec1b37c9d7] - Loading dashboard history for user 14
+2026-11-26 18:32:19.831 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b085f138b7c9998702ba28155c822d4,2dba32d36f0e7c97] -   Loading dashboard for user 14
+2026-11-26 18:32:19.831 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b085f131c494a6e109ea1bb0d6b3f8a,f0515aec1b37c9d7] - User 14 has no apartment -> empty history
+2026-11-26 18:32:19.832 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b085f138b7c9998702ba28155c822d4,2dba32d36f0e7c97] - User 14 has no apartment
+2026-11-26 18:32:55.641 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085f372c4b14f3d6d27cf35af1ad2b,28cf0a0e183c34fa] -   Loading dashboard for user 14
+2026-11-26 18:32:55.641 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b085f376159a43297a39d45b766d8f1,1b62051c89a8f412] - Loading dashboard history for user 14
+2026-11-26 18:32:55.642 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b085f372c4b14f3d6d27cf35af1ad2b,28cf0a0e183c34fa] - User 14 has no apartment
+2026-11-26 18:32:55.643 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b085f376159a43297a39d45b766d8f1,1b62051c89a8f412] - User 14 has no apartment -> empty history
+2026-11-26 18:32:55.651 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085f37349dd57c5caa2bc675132e15,d465e7b37330d27d] -   Loading dashboard for user 14
+2026-11-26 18:32:55.652 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b085f37e4fdb0df26af3bb1a9a109a1,8d5bc125c1db9e4b] - Loading dashboard history for user 14
+2026-11-26 18:32:55.653 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b085f37349dd57c5caa2bc675132e15,d465e7b37330d27d] - User 14 has no apartment
+2026-11-26 18:32:55.655 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b085f37e4fdb0df26af3bb1a9a109a1,8d5bc125c1db9e4b] - User 14 has no apartment -> empty history
+2026-11-26 18:33:48.502 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b085f6c7d1df3c0acfa4ae8641276ff,4cfad2d4bb94df22] -   Loading dashboard for user 14
+2026-11-26 18:33:48.502 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085f6c48bbac488891504ae4f64e97,0e4b1be3f9131c2a] - Loading dashboard history for user 14
+2026-11-26 18:33:48.504 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b085f6c7d1df3c0acfa4ae8641276ff,4cfad2d4bb94df22] - User 14 has no apartment
+2026-11-26 18:33:48.504 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b085f6c48bbac488891504ae4f64e97,0e4b1be3f9131c2a] - User 14 has no apartment -> empty history
+2026-11-26 18:33:48.511 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085f6c9ea8f383a9f43bc5c6c8086c,50c1305d7e5f8579] -   Loading dashboard for user 14
+2026-11-26 18:33:48.511 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085f6cd2fef49afac92910e92f9d5b,278b4c31776ed074] - Loading dashboard history for user 14
+2026-11-26 18:33:48.513 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b085f6cd2fef49afac92910e92f9d5b,278b4c31776ed074] - User 14 has no apartment -> empty history
+2026-11-26 18:33:48.513 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b085f6c9ea8f383a9f43bc5c6c8086c,50c1305d7e5f8579] - User 14 has no apartment
+2026-11-26 18:34:09.539 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b085f817be11cb26f893fe842bf93bb,f2d2644b38892852] -   Loading dashboard for user 14
+2026-11-26 18:34:09.540 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b085f817be11cb26f893fe842bf93bb,f2d2644b38892852] - User 14 has no apartment
+2026-11-26 18:34:09.571 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b085f810b635b9f5829d120b18938ec,695f5bec8a229a1e] - Loading dashboard history for user 14
+2026-11-26 18:34:09.574 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b085f810b635b9f5829d120b18938ec,695f5bec8a229a1e] - User 14 has no apartment -> empty history
+2026-11-26 18:34:09.582 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b085f8155fdb593240b9f4ac49bc934,f9ee2920acc8523c] -   Loading dashboard for user 14
+2026-11-26 18:34:09.582 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b085f81a6f8c948f1c0b7b780e83848,f9be9b1dc7c434b1] - Loading dashboard history for user 14
+2026-11-26 18:34:09.584 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b085f8155fdb593240b9f4ac49bc934,f9ee2920acc8523c] - User 14 has no apartment
+2026-11-26 18:34:09.584 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b085f81a6f8c948f1c0b7b780e83848,f9be9b1dc7c434b1] - User 14 has no apartment -> empty history
+2026-11-26 18:34:25.122 [http-nio-8080-exec-4] INFO  c.b.apartment.ApartmentController [6b085f91bf49ab5ba9d427c7ed0e6076,04f5ea254417dfca] - No apartments found for user id: 14
+2026-11-26 18:38:08.570 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b086070bad2f6ca37cd06585bc13528,f68d755c693e50d0] -   Loading dashboard for user 14
+2026-11-26 18:38:08.573 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b086070bad2f6ca37cd06585bc13528,f68d755c693e50d0] - User 14 has no apartment
+2026-11-26 18:38:08.577 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086070cd2c44a1b68469cf5d59b1f1,70fd846445e11712] - Loading dashboard history for user 14
+2026-11-26 18:38:08.579 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b086070031ec394a75d3374f48ae142,6d82d03826358a60] -   Loading dashboard for user 14
+2026-11-26 18:38:08.580 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086070cd2c44a1b68469cf5d59b1f1,70fd846445e11712] - User 14 has no apartment -> empty history
+2026-11-26 18:38:08.581 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b086070031ec394a75d3374f48ae142,6d82d03826358a60] - User 14 has no apartment
+2026-11-26 18:38:08.586 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b0860701ae8a106fe66aa094dad4bca,3eafe52798e54695] - Loading dashboard history for user 14
+2026-11-26 18:38:08.587 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b0860701ae8a106fe66aa094dad4bca,3eafe52798e54695] - User 14 has no apartment -> empty history
+2026-11-26 18:40:29.820 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b0860fd4a415d7272da47a933c0ab07,c194853a4db24246] -   Loading dashboard for user 14
+2026-11-26 18:40:29.820 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0860fd29f68bb508e4eda301aee60e,97b130f0a762c6de] - Loading dashboard history for user 14
+2026-11-26 18:40:29.822 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0860fd29f68bb508e4eda301aee60e,97b130f0a762c6de] - User 14 has no apartment -> empty history
+2026-11-26 18:40:29.822 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b0860fd4a415d7272da47a933c0ab07,c194853a4db24246] - User 14 has no apartment
+2026-11-26 18:40:29.832 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0860fda84345cbeb843377d95ebcac,ce972f157514d3ba] - Loading dashboard history for user 14
+2026-11-26 18:40:29.832 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b0860fd69e26a3030a839700b545957,807f9c27869dfbfa] -   Loading dashboard for user 14
+2026-11-26 18:40:29.834 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0860fda84345cbeb843377d95ebcac,ce972f157514d3ba] - User 14 has no apartment -> empty history
+2026-11-26 18:40:29.834 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b0860fd69e26a3030a839700b545957,807f9c27869dfbfa] - User 14 has no apartment
+2026-11-26 18:43:16.248 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b0861a4b6e9e983f6ab9fe2b51d7389,8c8e7654ac5d3ac1] -   Loading dashboard for user 14
+2026-11-26 18:43:16.248 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0861a4a4e1a650e2415a3de5640153,79a2b0560d054af6] - Loading dashboard history for user 14
+2026-11-26 18:43:16.254 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0861a4a4e1a650e2415a3de5640153,79a2b0560d054af6] - User 14 has no apartment -> empty history
+2026-11-26 18:43:16.254 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b0861a4b6e9e983f6ab9fe2b51d7389,8c8e7654ac5d3ac1] - User 14 has no apartment
+2026-11-26 18:43:16.264 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0861a48067037f786c2a9d719d4630,8a475be2731adc52] - Loading dashboard history for user 14
+2026-11-26 18:43:16.264 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0861a490c85d45fce5f8d7b725328a,1ff64b92a173b28a] -   Loading dashboard for user 14
+2026-11-26 18:43:16.268 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0861a48067037f786c2a9d719d4630,8a475be2731adc52] - User 14 has no apartment -> empty history
+2026-11-26 18:43:16.269 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0861a490c85d45fce5f8d7b725328a,1ff64b92a173b28a] - User 14 has no apartment
+2026-11-26 18:44:27.385 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b0861eb39d737fe09ef968d3130886a,e449d00bce7cdd48] -   Loading dashboard for user 14
+2026-11-26 18:44:27.387 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b0861eb045a31be8a328586a75d51d8,552801de371f600c] - Loading dashboard history for user 14
+2026-11-26 18:44:27.387 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b0861eb39d737fe09ef968d3130886a,e449d00bce7cdd48] - User 14 has no apartment
+2026-11-26 18:44:27.389 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b0861eb045a31be8a328586a75d51d8,552801de371f600c] - User 14 has no apartment -> empty history
+2026-11-26 18:44:27.395 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b0861eb138acbc752e22f80a219e96c,6a165a1361da6141] -   Loading dashboard for user 14
+2026-11-26 18:44:27.396 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0861ebefc18997f82de7817a60bf61,2ec2e5b34b5536ed] - Loading dashboard history for user 14
+2026-11-26 18:44:27.397 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b0861eb138acbc752e22f80a219e96c,6a165a1361da6141] - User 14 has no apartment
+2026-11-26 18:44:27.398 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0861ebefc18997f82de7817a60bf61,2ec2e5b34b5536ed] - User 14 has no apartment -> empty history
+2026-11-26 18:44:38.180 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0861f6895e4a2b491d43420d663ca4,9c6f927468c430bc] -   Loading dashboard for user 14
+2026-11-26 18:44:38.181 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0861f69a0b6269b943d97b16d38dc0,5337ca9cba30b0b6] - Loading dashboard history for user 14
+2026-11-26 18:44:38.183 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0861f69a0b6269b943d97b16d38dc0,5337ca9cba30b0b6] - User 14 has no apartment -> empty history
+2026-11-26 18:44:38.185 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0861f6895e4a2b491d43420d663ca4,9c6f927468c430bc] - User 14 has no apartment
+2026-11-26 18:44:38.193 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b0861f6b4834f6d94e7796e46b7d93c,47b41f52db384ea9] - Loading dashboard history for user 14
+2026-11-26 18:44:38.195 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0861f61975be806ca642b80a83e769,2ed5bd296dec6430] -   Loading dashboard for user 14
+2026-11-26 18:44:38.196 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b0861f6b4834f6d94e7796e46b7d93c,47b41f52db384ea9] - User 14 has no apartment -> empty history
+2026-11-26 18:44:38.197 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0861f61975be806ca642b80a83e769,2ed5bd296dec6430] - User 14 has no apartment
+2026-11-26 18:45:54.901 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0862421e9a0862b22cce06eb468a10,d95a337c93f5c066] -   Loading dashboard for user 14
+2026-11-26 18:45:54.901 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0862426051ff73dd40e7f343d87ca5,1e17e9dbd4ffde59] - Loading dashboard history for user 14
+2026-11-26 18:45:54.904 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0862426051ff73dd40e7f343d87ca5,1e17e9dbd4ffde59] - User 14 has no apartment -> empty history
+2026-11-26 18:45:54.904 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0862421e9a0862b22cce06eb468a10,d95a337c93f5c066] - User 14 has no apartment
+2026-11-26 18:45:54.910 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b0862428053255165451adeb149310d,8d5bc114b5208014] - Loading dashboard history for user 14
+2026-11-26 18:45:54.910 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b08624238c4e58168b8e406c5c6df0d,eeafd51698fd1fe4] -   Loading dashboard for user 14
+2026-11-26 18:45:54.912 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b0862428053255165451adeb149310d,8d5bc114b5208014] - User 14 has no apartment -> empty history
+2026-11-26 18:45:54.915 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b08624238c4e58168b8e406c5c6df0d,eeafd51698fd1fe4] - User 14 has no apartment
+2026-11-26 18:47:18.941 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b08629646567a9bdd1669d71dbce967,cae32dbc44f4dde9] -   Loading dashboard for user 14
+2026-11-26 18:47:18.944 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b086296aa6df116a7ea295d26da5797,9996ee7e82d0945b] - Loading dashboard history for user 14
+2026-11-26 18:47:18.944 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b08629646567a9bdd1669d71dbce967,cae32dbc44f4dde9] - User 14 has no apartment
+2026-11-26 18:47:18.952 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b086296aa6df116a7ea295d26da5797,9996ee7e82d0945b] - User 14 has no apartment -> empty history
+2026-11-26 18:47:18.955 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086296a032e0c4c7410654d9be782a,55092ae2183ba861] -   Loading dashboard for user 14
+2026-11-26 18:47:18.959 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086296a032e0c4c7410654d9be782a,55092ae2183ba861] - User 14 has no apartment
+2026-11-26 18:47:18.963 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0862961e0263a9e2b51677010825aa,4048e63eca1bcb37] - Loading dashboard history for user 14
+2026-11-26 18:47:18.966 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0862961e0263a9e2b51677010825aa,4048e63eca1bcb37] - User 14 has no apartment -> empty history
+2026-11-26 18:47:52.972 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0862b8311afda2a15c49f462ccd787,e627fd9b538a471e] -   Loading dashboard for user 14
+2026-11-26 18:47:52.998 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0862b82a1dbcf1460644d3dffb593c,140638ab8959b10c] - Loading dashboard history for user 14
+2026-11-26 18:47:52.999 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0862b8311afda2a15c49f462ccd787,e627fd9b538a471e] - User 14 has no apartment
+2026-11-26 18:47:53.002 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0862b82a1dbcf1460644d3dffb593c,140638ab8959b10c] - User 14 has no apartment -> empty history
+2026-11-26 18:47:53.017 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b0862b96b721c7950d02867326badc0,1c9b69b56e29720c] - Loading dashboard history for user 14
+2026-11-26 18:47:53.020 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b0862b9ced1eb9c1f89fca1d38c8cba,abc8ac39dedd84f1] -   Loading dashboard for user 14
+2026-11-26 18:47:53.021 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b0862b96b721c7950d02867326badc0,1c9b69b56e29720c] - User 14 has no apartment -> empty history
+2026-11-26 18:47:53.022 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b0862b9ced1eb9c1f89fca1d38c8cba,abc8ac39dedd84f1] - User 14 has no apartment
+2026-11-26 18:47:56.641 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b0862bc49982a5f02e1af8ab8e8461c,738b829b4fb6bef4] -   Loading dashboard for user 14
+2026-11-26 18:47:56.641 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b0862bc5896683d563aa41451afae8d,5cf903e676048877] - Loading dashboard history for user 14
+2026-11-26 18:47:56.643 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b0862bc5896683d563aa41451afae8d,5cf903e676048877] - User 14 has no apartment -> empty history
+2026-11-26 18:47:56.644 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b0862bc49982a5f02e1af8ab8e8461c,738b829b4fb6bef4] - User 14 has no apartment
+2026-11-26 18:47:56.661 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0862bc3ca205faaf00485e3dc9eae6,710f78510341b45d] -   Loading dashboard for user 14
+2026-11-26 18:47:56.661 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0862bc551731d00a169b2aec8c7711,9a043250ad7ad4ef] - Loading dashboard history for user 14
+2026-11-26 18:47:56.664 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0862bc3ca205faaf00485e3dc9eae6,710f78510341b45d] - User 14 has no apartment
+2026-11-26 18:47:56.664 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0862bc551731d00a169b2aec8c7711,9a043250ad7ad4ef] - User 14 has no apartment -> empty history
+2026-11-26 18:51:00.029 [http-nio-8080-exec-3] INFO  c.b.apartment.ApartmentController [6b0863743b82a06b2c1f74b99d30550e,ac9467e11296bac9] - No apartments found for user id: 14
+2026-11-26 18:54:07.672 [http-nio-8080-exec-4] INFO  c.b.apartment.ApartmentController [6b08642f367371569171df341ad3a88a,95273e58d8afc02b] - No apartments found for user id: 14
+2026-11-26 18:54:08.385 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0864300b569c481a15ae30899f0cf6,0b1e0f1156038975] -   Loading dashboard for user 14
+2026-11-26 18:54:08.394 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0864300b569c481a15ae30899f0cf6,0b1e0f1156038975] - User 14 has no apartment
+2026-11-26 18:54:08.404 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b086430107251934438789e6daadbfa,759992dd539a4d00] - Loading dashboard history for user 14
+2026-11-26 18:54:08.406 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086430e65e44e447d0545bcb441be8,bcb5b820b17966e3] -   Loading dashboard for user 14
+2026-11-26 18:54:08.408 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b086430107251934438789e6daadbfa,759992dd539a4d00] - User 14 has no apartment -> empty history
+2026-11-26 18:54:08.409 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086430e65e44e447d0545bcb441be8,bcb5b820b17966e3] - User 14 has no apartment
+2026-11-26 18:54:08.415 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b08643097ef4625d559f5740c4826b4,f518549add45e8c9] - Loading dashboard history for user 14
+2026-11-26 18:54:08.418 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b08643097ef4625d559f5740c4826b4,f518549add45e8c9] - User 14 has no apartment -> empty history
+2026-11-26 18:58:24.384 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b086530a086f97808223e7a6e46b003,779b34194c04fc83] -   Loading dashboard for user 14
+2026-11-26 18:58:24.387 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b086530d664bfce7d5e918332165692,1e77a9f18898a496] - Loading dashboard history for user 14
+2026-11-26 18:58:24.388 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b086530a086f97808223e7a6e46b003,779b34194c04fc83] - User 14 has no apartment
+2026-11-26 18:58:24.390 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b086530d664bfce7d5e918332165692,1e77a9f18898a496] - User 14 has no apartment -> empty history
+2026-11-26 18:58:24.399 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b086530cbb405de08fa52b8047a2a41,316cc087178d123e] -   Loading dashboard for user 14
+2026-11-26 18:58:24.400 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b086530ae2d1e4290d0de889d89de82,f84af3b8421f2a43] - Loading dashboard history for user 14
+2026-11-26 18:58:24.402 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b086530cbb405de08fa52b8047a2a41,316cc087178d123e] - User 14 has no apartment
+2026-11-26 18:58:24.403 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b086530ae2d1e4290d0de889d89de82,f84af3b8421f2a43] - User 14 has no apartment -> empty history
+2026-11-26 18:59:59.114 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b08658fdf7a95d4c5d0e003714da464,76e04d27e5936a37] -   Loading dashboard for user 14
+2026-11-26 18:59:59.117 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b08658fdf7a95d4c5d0e003714da464,76e04d27e5936a37] - User 14 has no apartment
+2026-11-26 18:59:59.121 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b08658ff69869bb83b73c7944a808d2,63676d17fb3f880e] - Loading dashboard history for user 14
+2026-11-26 18:59:59.123 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b08658ff69869bb83b73c7944a808d2,63676d17fb3f880e] - User 14 has no apartment -> empty history
+2026-11-26 18:59:59.129 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b08658f5da5d3a1379e285fb9bdbbb8,dcd942bc49167f6c] - Loading dashboard history for user 14
+2026-11-26 18:59:59.130 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b08658f17de4492b3e002e358b80377,a7e14ee50c96b2de] -   Loading dashboard for user 14
+2026-11-26 18:59:59.132 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b08658f5da5d3a1379e285fb9bdbbb8,dcd942bc49167f6c] - User 14 has no apartment -> empty history
+2026-11-26 18:59:59.133 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b08658f17de4492b3e002e358b80377,a7e14ee50c96b2de] - User 14 has no apartment
+2026-11-26 19:02:34.335 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b08662ae0b3b56f547cdebb731d9cb6,d05fcdc7c34077ca] -   Loading dashboard for user 14
+2026-11-26 19:02:34.335 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b08662ab659f2368724162dcf2eb320,35e2a02b6d19c3ce] - Loading dashboard history for user 14
+2026-11-26 19:02:34.337 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b08662ae0b3b56f547cdebb731d9cb6,d05fcdc7c34077ca] - User 14 has no apartment
+2026-11-26 19:02:34.337 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b08662ab659f2368724162dcf2eb320,35e2a02b6d19c3ce] - User 14 has no apartment -> empty history
+2026-11-26 19:02:34.345 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b08662a88021a204347d335843a4dc5,5e0c838c056ed554] -   Loading dashboard for user 14
+2026-11-26 19:02:34.346 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b08662a62d24d6921c0e5664739e381,95a9ee80ac4a502d] - Loading dashboard history for user 14
+2026-11-26 19:02:34.347 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b08662a88021a204347d335843a4dc5,5e0c838c056ed554] - User 14 has no apartment
+2026-11-26 19:02:34.348 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b08662a62d24d6921c0e5664739e381,95a9ee80ac4a502d] - User 14 has no apartment -> empty history
+2026-11-26 19:04:10.313 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b08668a74acb99af60e3433382ed066,b759d31e43ef67c7] -   Loading dashboard for user 14
+2026-11-26 19:04:10.315 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b08668a74acb99af60e3433382ed066,b759d31e43ef67c7] - User 14 has no apartment
+2026-11-26 19:04:10.315 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b08668a4f5240af1e98c4c6a4b3f78d,f667b8f5500c4728] - Loading dashboard history for user 14
+2026-11-26 19:04:10.317 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b08668a4f5240af1e98c4c6a4b3f78d,f667b8f5500c4728] - User 14 has no apartment -> empty history
+2026-11-26 19:04:10.321 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b08668a7b81e7cf6beac9cd88a34976,692256b157cf527c] -   Loading dashboard for user 14
+2026-11-26 19:04:10.323 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b08668a7b81e7cf6beac9cd88a34976,692256b157cf527c] - User 14 has no apartment
+2026-11-26 19:04:10.330 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b08668a1c2e0622c5288d9eedabf8e2,7d9222534fb73612] - Loading dashboard history for user 14
+2026-11-26 19:04:10.332 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b08668a1c2e0622c5288d9eedabf8e2,7d9222534fb73612] - User 14 has no apartment -> empty history
+2026-11-26 19:08:32.820 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b08679015bf6ddbeebcc3514844b972,65feb228613a2491] -   Loading dashboard for user 14
+2026-11-26 19:08:32.820 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b086790cb2941601d9f7bceba080531,5f4c5fb353b736ba] - Loading dashboard history for user 14
+2026-11-26 19:08:32.822 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b086790cb2941601d9f7bceba080531,5f4c5fb353b736ba] - User 14 has no apartment -> empty history
+2026-11-26 19:08:32.822 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b08679015bf6ddbeebcc3514844b972,65feb228613a2491] - User 14 has no apartment
+2026-11-26 19:08:32.853 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086790c7f6fd1288b76741361bd4a1,bf5933d71ff75375] - Loading dashboard history for user 14
+2026-11-26 19:08:32.855 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086790c7f6fd1288b76741361bd4a1,bf5933d71ff75375] - User 14 has no apartment -> empty history
+2026-11-26 19:08:32.874 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b086790fdbdd3138dbcfe6c083c2ca6,f79e5db4736c3e69] -   Loading dashboard for user 14
+2026-11-26 19:08:32.878 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b086790fdbdd3138dbcfe6c083c2ca6,f79e5db4736c3e69] - User 14 has no apartment
+2026-11-26 19:08:37.476 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b086795b83ba2c2c5a6e5850ee321b7,2a41cc11e190d5e8] -   Loading dashboard for user 14
+2026-11-26 19:08:37.478 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b086795b83ba2c2c5a6e5850ee321b7,2a41cc11e190d5e8] - User 14 has no apartment
+2026-11-26 19:08:37.479 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b086795bac47f03005f6936b37477c7,f22bc89a39b8b0e8] - Loading dashboard history for user 14
+2026-11-26 19:08:37.481 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b086795bac47f03005f6936b37477c7,f22bc89a39b8b0e8] - User 14 has no apartment -> empty history
+2026-11-26 19:08:37.483 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b086795054fb440d46cc37bb7b4c20f,ca978be22cb18d07] -   Loading dashboard for user 14
+2026-11-26 19:08:37.485 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b086795054fb440d46cc37bb7b4c20f,ca978be22cb18d07] - User 14 has no apartment
+2026-11-26 19:08:37.496 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086795b30739bae7658c52e1ea16ee,e00e10f3e801fbe1] - Loading dashboard history for user 14
+2026-11-26 19:08:37.498 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086795b30739bae7658c52e1ea16ee,e00e10f3e801fbe1] - User 14 has no apartment -> empty history
+2026-11-26 19:09:15.357 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b0867bbbfce18772693335b34985eda,8b580d61e31a1980] -   Loading dashboard for user 14
+2026-11-26 19:09:15.358 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0867bb59e34e38d02de628ed1aaa90,7f416c3f4209dec0] - Loading dashboard history for user 14
+2026-11-26 19:09:15.358 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b0867bbbfce18772693335b34985eda,8b580d61e31a1980] - User 14 has no apartment
+2026-11-26 19:09:15.360 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0867bb59e34e38d02de628ed1aaa90,7f416c3f4209dec0] - User 14 has no apartment -> empty history
+2026-11-26 19:09:15.364 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0867bb79acde5ad1ab58cd6643fb86,b5ef8fc17f071cb6] -   Loading dashboard for user 14
+2026-11-26 19:09:15.366 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0867bb79acde5ad1ab58cd6643fb86,b5ef8fc17f071cb6] - User 14 has no apartment
+2026-11-26 19:09:15.369 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0867bb41beb11559c0ebb9f97d403f,b84da9a10218cd64] - Loading dashboard history for user 14
+2026-11-26 19:09:15.372 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0867bb41beb11559c0ebb9f97d403f,b84da9a10218cd64] - User 14 has no apartment -> empty history
+2026-11-26 19:09:39.128 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0867d312655a5d681ca89d79dfb794,13830ec380a325f0] -   Loading dashboard for user 14
+2026-11-26 19:09:39.130 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0867d312655a5d681ca89d79dfb794,13830ec380a325f0] - User 14 has no apartment
+2026-11-26 19:09:39.131 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0867d3142a2e4f7afe09f82ec56510,537c3d687f39a27c] - Loading dashboard history for user 14
+2026-11-26 19:09:39.134 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0867d3142a2e4f7afe09f82ec56510,537c3d687f39a27c] - User 14 has no apartment -> empty history
+2026-11-26 19:09:39.136 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0867d31ac4b0a965de04d96e336476,97ac6df251495996] -   Loading dashboard for user 14
+2026-11-26 19:09:39.139 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0867d31ac4b0a965de04d96e336476,97ac6df251495996] - User 14 has no apartment
+2026-11-26 19:09:39.154 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b0867d3c0d510290dd9dfb15742fa89,72883eb6fd3e4b53] - Loading dashboard history for user 14
+2026-11-26 19:09:39.157 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b0867d3c0d510290dd9dfb15742fa89,72883eb6fd3e4b53] - User 14 has no apartment -> empty history
+2026-11-26 19:09:45.091 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0867d9d6227a31c4678e2d64dd7d89,f1189bf7f3221438] -   Loading dashboard for user 14
+2026-11-26 19:09:45.093 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b0867d98a0e589de487195c1d8e333f,c222a2f9b7ff0a2c] - Loading dashboard history for user 14
+2026-11-26 19:09:45.093 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0867d9d6227a31c4678e2d64dd7d89,f1189bf7f3221438] - User 14 has no apartment
+2026-11-26 19:09:45.094 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b0867d98a0e589de487195c1d8e333f,c222a2f9b7ff0a2c] - User 14 has no apartment -> empty history
+2026-11-26 19:09:45.099 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b0867d9e8dd07a2e506d05301458c88,5c6de9aa88303f55] -   Loading dashboard for user 14
+2026-11-26 19:09:45.101 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b0867d9cbdb7f92c4bf2fda11bbdbb5,9653666d044ef9b2] - Loading dashboard history for user 14
+2026-11-26 19:09:45.101 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b0867d9e8dd07a2e506d05301458c88,5c6de9aa88303f55] - User 14 has no apartment
+2026-11-26 19:09:45.102 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b0867d9cbdb7f92c4bf2fda11bbdbb5,9653666d044ef9b2] - User 14 has no apartment -> empty history
+2026-11-26 19:09:51.609 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b0867df46bcb1753f62adcbf644e620,790ce73647fac24d] -   Loading dashboard for user 14
+2026-11-26 19:09:51.610 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b0867df46bcb1753f62adcbf644e620,790ce73647fac24d] - User 14 has no apartment
+2026-11-26 19:09:51.611 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0867df7a6b88e6e2298c94cb38187c,19c626920955880a] - Loading dashboard history for user 14
+2026-11-26 19:09:51.613 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0867df7a6b88e6e2298c94cb38187c,19c626920955880a] - User 14 has no apartment -> empty history
+2026-11-26 19:09:51.615 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b0867df5b1a12109d06ddfb565047d4,0f7391a85377340f] -   Loading dashboard for user 14
+2026-11-26 19:09:51.616 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b0867df5b1a12109d06ddfb565047d4,0f7391a85377340f] - User 14 has no apartment
+2026-11-26 19:09:51.632 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b0867dfeb918a3dbe283492495cff4e,22bf3f6e4abe02fe] - Loading dashboard history for user 14
+2026-11-26 19:09:51.634 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b0867dfeb918a3dbe283492495cff4e,22bf3f6e4abe02fe] - User 14 has no apartment -> empty history
+2026-11-26 19:09:58.120 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b0867e60c636bf40b3bd7b0a68a4a23,bb2dd5607e76c67f] -   Loading dashboard for user 14
+2026-11-26 19:09:58.120 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0867e6f98362c364f92cd6466b293a,7eedcaceb62a1092] - Loading dashboard history for user 14
+2026-11-26 19:09:58.121 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b0867e60c636bf40b3bd7b0a68a4a23,bb2dd5607e76c67f] - User 14 has no apartment
+2026-11-26 19:09:58.122 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0867e6f98362c364f92cd6466b293a,7eedcaceb62a1092] - User 14 has no apartment -> empty history
+2026-11-26 19:09:58.128 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0867e692154dfa78e8c56b413f45ff,cbb0ab4037bd3042] -   Loading dashboard for user 14
+2026-11-26 19:09:58.130 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0867e692154dfa78e8c56b413f45ff,cbb0ab4037bd3042] - User 14 has no apartment
+2026-11-26 19:09:58.130 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0867e65ec83d75811a4e65557a5141,59996db67bcd02d2] - Loading dashboard history for user 14
+2026-11-26 19:09:58.131 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0867e65ec83d75811a4e65557a5141,59996db67bcd02d2] - User 14 has no apartment -> empty history
+2026-11-26 19:10:56.866 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0868207dfaa2766f66cff8654848ec,6bf0e7fe7277bede] -   Loading dashboard for user 14
+2026-11-26 19:10:56.867 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0868207dfaa2766f66cff8654848ec,6bf0e7fe7277bede] - User 14 has no apartment
+2026-11-26 19:10:56.868 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b08682031da6a2fd1974293992dcef9,4eb3788f1ded3e7b] - Loading dashboard history for user 14
+2026-11-26 19:10:56.870 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b08682031da6a2fd1974293992dcef9,4eb3788f1ded3e7b] - User 14 has no apartment -> empty history
+2026-11-26 19:10:56.873 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086820537ee1ceb3196699c8a6ff1f,af3033d6dce9b827] -   Loading dashboard for user 14
+2026-11-26 19:10:56.874 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086820537ee1ceb3196699c8a6ff1f,af3033d6dce9b827] - User 14 has no apartment
+2026-11-26 19:10:56.875 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b086820f9cee212ef7473aab733446b,011515b0b34e2840] - Loading dashboard history for user 14
+2026-11-26 19:10:56.877 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b086820f9cee212ef7473aab733446b,011515b0b34e2840] - User 14 has no apartment -> empty history
+2026-11-26 19:11:40.818 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b08684c3d9b083769fe03ed74fb71b6,d1636a9343c32e2a] -   Loading dashboard for user 14
+2026-11-26 19:11:40.820 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b08684c3d9b083769fe03ed74fb71b6,d1636a9343c32e2a] - User 14 has no apartment
+2026-11-26 19:11:40.824 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b08684c72c866ee1dabb3c661b485d1,a40da9dafca81415] - Loading dashboard history for user 14
+2026-11-26 19:11:40.825 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b08684c3f4388c67f8aade8ed9e28b7,72cf3b4a48125928] -   Loading dashboard for user 14
+2026-11-26 19:11:40.826 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b08684c72c866ee1dabb3c661b485d1,a40da9dafca81415] - User 14 has no apartment -> empty history
+2026-11-26 19:11:40.827 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b08684c3f4388c67f8aade8ed9e28b7,72cf3b4a48125928] - User 14 has no apartment
+2026-11-26 19:11:40.833 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b08684c796123aa4ed1727081fafa3b,25ad820542f94c56] - Loading dashboard history for user 14
+2026-11-26 19:11:40.836 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b08684c796123aa4ed1727081fafa3b,25ad820542f94c56] - User 14 has no apartment -> empty history
+2026-11-26 19:13:27.205 [http-nio-8080-exec-5] INFO  c.b.u.UserDashboardService [6b0868b75e4447f9472961fa7874bd4e,a5f4fab8c15e84b8] -   Loading dashboard for user 14
+2026-11-26 19:13:27.206 [http-nio-8080-exec-4] INFO  c.b.u.UserDashboardService [6b0868b737ddb2557679764a394ef7f5,e00c549e40159594] - Loading dashboard history for user 14
+2026-11-26 19:13:27.211 [http-nio-8080-exec-4] WARN  c.b.u.UserDashboardService [6b0868b737ddb2557679764a394ef7f5,e00c549e40159594] - User 14 has no apartment -> empty history
+2026-11-26 19:13:27.211 [http-nio-8080-exec-5] WARN  c.b.u.UserDashboardService [6b0868b75e4447f9472961fa7874bd4e,a5f4fab8c15e84b8] - User 14 has no apartment
+2026-11-26 19:13:27.219 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b0868b7752908500b76214a9e31d25b,460943bd91e1f479] - Loading dashboard history for user 14
+2026-11-26 19:13:27.220 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b0868b741c541aa7ddc73653c2fafba,cbacf1adf5a5cd31] -   Loading dashboard for user 14
+2026-11-26 19:13:27.224 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b0868b741c541aa7ddc73653c2fafba,cbacf1adf5a5cd31] - User 14 has no apartment
+2026-11-26 19:13:27.226 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b0868b7752908500b76214a9e31d25b,460943bd91e1f479] - User 14 has no apartment -> empty history
+2026-11-26 19:27:22.617 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b086bfa9bf16744b81e4ede000dcd76,e15bde5a945e7b73] -   Loading dashboard for user 14
+2026-11-26 19:27:22.617 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b086bfa3aa13d4a3beebb9817060d1f,c50262482588bb49] - Loading dashboard history for user 14
+2026-11-26 19:27:22.619 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b086bfa9bf16744b81e4ede000dcd76,e15bde5a945e7b73] - User 14 has no apartment
+2026-11-26 19:27:22.623 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b086bfa3aa13d4a3beebb9817060d1f,c50262482588bb49] - User 14 has no apartment -> empty history
+2026-11-26 19:27:22.631 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b086bfac2b2d147dd95d362ee8b68b2,51567d865e82b406] -   Loading dashboard for user 14
+2026-11-26 19:27:22.633 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086bfaac99da80098b7744fd7382a4,2d92ec0df78442a9] - Loading dashboard history for user 14
+2026-11-26 19:27:22.634 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b086bfac2b2d147dd95d362ee8b68b2,51567d865e82b406] - User 14 has no apartment
+2026-11-26 19:27:22.636 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086bfaac99da80098b7744fd7382a4,2d92ec0df78442a9] - User 14 has no apartment -> empty history
+2026-11-26 19:27:24.323 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b086bfcc3dd26e02c692665487c5cc9,743045caf5320c0c] -   Loading dashboard for user 14
+2026-11-26 19:27:24.323 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b086bfc7e642dcb0d29677b1ce1aac4,ce8a4be791e91dc5] - Loading dashboard history for user 14
+2026-11-26 19:27:24.326 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b086bfc7e642dcb0d29677b1ce1aac4,ce8a4be791e91dc5] - User 14 has no apartment -> empty history
+2026-11-26 19:27:24.333 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b086bfcc3dd26e02c692665487c5cc9,743045caf5320c0c] - User 14 has no apartment
+2026-11-26 19:27:24.338 [http-nio-8080-exec-10] INFO  c.b.u.UserDashboardService [6b086bfcd11797a5da05f082db9c29d7,91723df4908281a4] - Loading dashboard history for user 14
+2026-11-26 19:27:24.339 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b086bfcb900e21d0d9aca66612a0a13,ddfcd0c1845c9d82] -   Loading dashboard for user 14
+2026-11-26 19:27:24.341 [http-nio-8080-exec-10] WARN  c.b.u.UserDashboardService [6b086bfcd11797a5da05f082db9c29d7,91723df4908281a4] - User 14 has no apartment -> empty history
+2026-11-26 19:27:24.342 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b086bfcb900e21d0d9aca66612a0a13,ddfcd0c1845c9d82] - User 14 has no apartment
+2026-11-26 19:27:26.883 [http-nio-8080-exec-1] INFO  c.b.u.UserDashboardService [6b086bfec102e02110f959782204ac4d,df4eeaf9e1a4e867] -   Loading dashboard for user 14
+2026-11-26 19:27:26.886 [http-nio-8080-exec-1] WARN  c.b.u.UserDashboardService [6b086bfec102e02110f959782204ac4d,df4eeaf9e1a4e867] - User 14 has no apartment
+2026-11-26 19:27:26.886 [http-nio-8080-exec-9] INFO  c.b.u.UserDashboardService [6b086bfee477672a3017bc82f51c226b,f35ec7b9d16034af] - Loading dashboard history for user 14
+2026-11-26 19:27:26.888 [http-nio-8080-exec-9] WARN  c.b.u.UserDashboardService [6b086bfee477672a3017bc82f51c226b,f35ec7b9d16034af] - User 14 has no apartment -> empty history
+2026-11-26 19:27:26.892 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b086bfe5631a20d69867cac456ff4a4,c77fbc01475b0dce] -   Loading dashboard for user 14
+2026-11-26 19:27:26.895 [http-nio-8080-exec-7] INFO  c.b.u.UserDashboardService [6b086bfe0811d5318953af2ef35e43ee,5b45c767a7fc29a7] - Loading dashboard history for user 14
+2026-11-26 19:27:26.897 [http-nio-8080-exec-7] WARN  c.b.u.UserDashboardService [6b086bfe0811d5318953af2ef35e43ee,5b45c767a7fc29a7] - User 14 has no apartment -> empty history
+2026-11-26 19:27:26.897 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b086bfe5631a20d69867cac456ff4a4,c77fbc01475b0dce] - User 14 has no apartment
+2026-11-26 19:27:29.209 [http-nio-8080-exec-1] INFO  c.b.apartment.ApartmentController [6b086c019fb667a06cee1b326c915889,ff978ee984942eb6] - No apartments found for user id: 14
+2026-11-26 21:40:10.993 [http-nio-8080-exec-3] INFO  c.b.apartment.ApartmentController [6b088b1ac9daabefe0461bc348ee3693,090dac664044cdc8] - No apartments found for user id: 11
+2026-11-26 21:43:34.718 [http-nio-8080-exec-7] INFO  c.b.apartment.ApartmentController [6b088be6f2e3983daf3d7ea5a8b34c06,d4e581f2d27dda2e] - No apartments found for user id: 11
+2026-11-26 21:43:48.872 [http-nio-8080-exec-2] INFO  c.b.apartment.ApartmentController [6b088bf4979e1e96e9c68ca4a35a7c0a,9f27cfc16c24470d] - No apartments found for user id: 11
+2026-11-26 22:43:18.044 [http-nio-8080-exec-3] INFO  c.b.u.UserDashboardService [6b0899e68484ed5d138d9dfb2b12c648,44d38c2d1ad63a8e] -   Loading dashboard for user 11
+2026-11-26 22:43:18.046 [http-nio-8080-exec-2] INFO  c.b.u.UserDashboardService [6b0899e680e57e11181b9e263a073c20,4708ce89f019a9e7] - Loading dashboard history for user 11
+2026-11-26 22:43:18.048 [http-nio-8080-exec-3] WARN  c.b.u.UserDashboardService [6b0899e68484ed5d138d9dfb2b12c648,44d38c2d1ad63a8e] - User 11 has no apartment
+2026-11-26 22:43:18.048 [http-nio-8080-exec-2] WARN  c.b.u.UserDashboardService [6b0899e680e57e11181b9e263a073c20,4708ce89f019a9e7] - User 11 has no apartment -> empty history
+2026-11-26 22:43:18.057 [http-nio-8080-exec-8] INFO  c.b.u.UserDashboardService [6b0899e6ff39d00aa53c034fbbb90f89,b6f603797202f10b] -   Loading dashboard for user 11
+2026-11-26 22:43:18.058 [http-nio-8080-exec-6] INFO  c.b.u.UserDashboardService [6b0899e6cdadf551ff0d8ae3020a1aa4,2d675a2284ef1e51] - Loading dashboard history for user 11
+2026-11-26 22:43:18.058 [http-nio-8080-exec-8] WARN  c.b.u.UserDashboardService [6b0899e6ff39d00aa53c034fbbb90f89,b6f603797202f10b] - User 11 has no apartment
+2026-11-26 22:43:18.061 [http-nio-8080-exec-6] WARN  c.b.u.UserDashboardService [6b0899e6cdadf551ff0d8ae3020a1aa4,2d675a2284ef1e51] - User 11 has no apartment -> empty history

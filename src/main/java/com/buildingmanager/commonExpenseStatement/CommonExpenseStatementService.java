@@ -57,6 +57,9 @@ public class CommonExpenseStatementService {
     private final NotificationPreferenceService notificationPreferenceService;
     private final EmailService emailService;
     private final StatementPdfService statementPdfService;
+    private final com.buildingmanager.finance.TreasuryService treasuryService;
+    private final com.buildingmanager.expenseReceipt.ExpenseReceiptService receiptService;
+    private org.springframework.security.core.Authentication authentication(){return org.springframework.security.core.context.SecurityContextHolder.getContext().getAuthentication();}
 
     private static BigDecimal bd(BigDecimal v) {
         return v == null ? BigDecimal.ZERO : v;
@@ -94,6 +97,18 @@ public class CommonExpenseStatementService {
     @Auditable(action = AuditAction.CREATE)
     public CommonExpenseStatement createAndSend(CommonExpenseStatement statement) {
 
+        treasuryService.prepareStatementIssue(statement, authentication());
+        String fingerprint=issueFingerprint(statement);
+        if(statement.getIssueRequestKey()!=null){
+            var previous=commonExpenseStatementRepository.findByIssueRequestKey(statement.getIssueRequestKey());
+            if(previous.isPresent()){
+                if(!java.util.Objects.equals(previous.get().getIssueFingerprint(),fingerprint))
+                    throw new org.springframework.web.server.ResponseStatusException(org.springframework.http.HttpStatus.CONFLICT,"This issue request has already been used with different details.");
+                return previous.get();
+            }
+        }
+        statement.setIssueFingerprint(fingerprint);
+        receiptService.bind(statement);
         if (statement.getId() != null || statement.getItems().stream().anyMatch(i -> i.getId() != null)) {
             throw new IllegalArgumentException("Creation requires a new statement and new items without IDs.");
         }
@@ -135,7 +150,7 @@ public class CommonExpenseStatementService {
         for (CommonExpenseItem item : statement.getItems()) {
             if (item.getCategory() == ExpenseCategory.SPECIAL) {
                 List<Integer> selected = item.getSelectedApartmentIds();
-                if (selected == null || selected.isEmpty() || selected.contains(null)
+                if (selected == null || selected.isEmpty() || selected.stream().anyMatch(java.util.Objects::isNull)
                         || new HashSet<>(selected).size() != selected.size() || !apartmentIds.containsAll(selected)) {
                     throw new IllegalArgumentException("SPECIAL expenses require distinct apartment IDs belonging to the statement building.");
                 }
@@ -246,6 +261,8 @@ public class CommonExpenseStatementService {
         }
 
 
+        treasuryService.recordStatementExpenses(saved, authentication());
+
         // 9) Notifications ΜΙΑ φορά σε όλους τους χρήστες
         Building building = buildingRepository.findById(buildingId)
                 .orElseThrow(() -> new RuntimeException("Building not found"));
@@ -305,6 +322,9 @@ public class CommonExpenseStatementService {
         if (statement.getId() != null || statement.getItems().stream().anyMatch(i -> i.getId() != null)) {
             throw new IllegalArgumentException("Creation requires a new statement and new items without IDs.");
         }
+        treasuryService.authorizeManagerRead(statement.getBuilding().getId(),authentication());
+        receiptService.bind(statement);
+        statement.setIssueRequestKey(null);
         Integer buildingId = statement.getBuilding().getId();
 
         // Υπολογισμός sequence
@@ -442,6 +462,7 @@ public class CommonExpenseStatementService {
         CommonExpenseStatement statement = commonExpenseStatementRepository.findById(id)
                 .orElseThrow(() -> new IllegalArgumentException("Δεν βρέθηκε statement με ID: " + id));
 
+        treasuryService.assertStatementCanDelete(statement, authentication());
         boolean hasAllocations = statement.getItems().stream()
                 .anyMatch(item -> item.getAllocations() != null && !item.getAllocations().isEmpty());
 
@@ -492,6 +513,8 @@ public class CommonExpenseStatementService {
             throw new IllegalStateException("Only drafts without allocations can be edited.");
         }
 
+        treasuryService.authorizeManagerRead(entity.getBuilding().getId(),authentication());
+        entity.setExpenseAccount(dto.getExpenseAccount());
         entity.setCode(dto.getCode());
         entity.setType(dto.getType());
         entity.setMonth(dto.getMonth());
@@ -510,10 +533,13 @@ public class CommonExpenseStatementService {
             item.setPrice(itemDto.getPrice());
             item.setSelectedApartmentIds(itemDto.getSelectedApartmentIds() == null
                     ? new ArrayList<>() : new ArrayList<>(itemDto.getSelectedApartmentIds()));
+            item.setExpenseAccount(itemDto.getExpenseAccount()!=null ? itemDto.getExpenseAccount() : dto.getExpenseAccount()!=null ? dto.getExpenseAccount() : com.buildingmanager.finance.TreasuryModels.Account.CASH);
+            item.setReceipt(CommonExpenseStatementMapper.receipt(itemDto.getReceiptId()));
             item.setStatement(entity);
             entity.getItems().add(item);
         });
 
+        receiptService.bind(entity);
         // Υπολογισμός συνόλων
         BigDecimal subTotal = entity.getItems().stream()
                 .map(i -> bd(i.getPrice()))
@@ -548,5 +574,17 @@ public class CommonExpenseStatementService {
     }
 
 
+
+    private String issueFingerprint(CommonExpenseStatement statement){
+        try{
+            List<Object> values=new ArrayList<>();
+            values.add(statement.getBuilding().getId());values.add(statement.getExpenseAccount());values.add(statement.getCode());
+            values.add(statement.getType());values.add(statement.getMonth());values.add(String.valueOf(statement.getStartDate()));values.add(String.valueOf(statement.getEndDate()));
+            values.add(statement.getDiscountPercent());values.add(statement.getTaxPercent());values.add(statement.getDescription());
+            for(var item:statement.getItems())values.add(java.util.Arrays.asList(item.getCategory(),item.getDescriptionItem(),s2(item.getPrice()).toPlainString(),item.getExpenseAccount(),
+                item.getReceipt()==null?null:item.getReceipt().getId(),item.getSelectedApartmentIds()==null?List.of():item.getSelectedApartmentIds().stream().sorted(Comparator.nullsFirst(Comparator.naturalOrder())).toList()));
+            return java.util.HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(objectMapper.writeValueAsBytes(values)));
+        }catch(java.security.NoSuchAlgorithmException|java.io.IOException ex){throw new IllegalStateException("Could not validate the issue request",ex);}
+    }
 
 }

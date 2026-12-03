@@ -30,7 +30,7 @@ class BulkApartmentServiceTest {
     @BeforeEach
     void setup() {
         service = new BulkApartmentService(buildings, apartments, new ApartmentMapper(), validation,
-                permissions, Validation.buildDefaultValidatorFactory().getValidator());
+                permissions, Validation.buildDefaultValidatorFactory().getValidator(), mock(com.buildingmanager.subscription.SubscriptionEntitlementService.class));
         when(auth.getPrincipal()).thenReturn(user);
     }
 

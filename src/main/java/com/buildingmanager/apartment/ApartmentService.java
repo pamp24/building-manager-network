@@ -35,6 +35,7 @@ public class ApartmentService {
     private final UserRepository userRepository;
     private final InviteRepository inviteRepository;
     private final BuildingPermissionService buildingPermissionService;
+    private final com.buildingmanager.subscription.SubscriptionEntitlementService entitlements;
 
     @Transactional
     public Object save(
@@ -63,6 +64,8 @@ public class ApartmentService {
                             + "σε αυτή την πολυκατοικία"
             );
         }
+
+        entitlements.assertApartmentCapacity(building.getId(), 1);
 
         validateApartmentData(
                 building.getId(),
@@ -192,6 +195,8 @@ public class ApartmentService {
                                 + "σε αυτή την πολυκατοικία"
                 );
             }
+
+            entitlements.assertApartmentCapacity(building.getId(), 1);
 
             validateApartmentData(
                     building.getId(),

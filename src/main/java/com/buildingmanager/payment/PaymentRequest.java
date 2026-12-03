@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 public class PaymentRequest {
     @NotNull
     private Integer statementId;
+    private java.util.UUID requestKey;
     private Integer userId;
     private Integer apartmentId;
     @NotNull

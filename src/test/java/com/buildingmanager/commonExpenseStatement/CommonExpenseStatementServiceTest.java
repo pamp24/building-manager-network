@@ -65,7 +65,10 @@ class CommonExpenseStatementServiceTest {
         service = new CommonExpenseStatementService(
                 commonExpenseStatementRepository, apartmentRepository,
                 commonExpenseAllocationRepository, notificationService,
-                buildingRepository, objectMapper
+                buildingRepository, objectMapper,
+                preferenceServiceForTests(), org.mockito.Mockito.mock(com.buildingmanager.email.EmailService.class),
+                org.mockito.Mockito.mock(StatementPdfService.class), org.mockito.Mockito.mock(com.buildingmanager.finance.TreasuryService.class),
+                org.mockito.Mockito.mock(com.buildingmanager.expenseReceipt.ExpenseReceiptService.class)
         );
 
         building = Building.builder().id(1).name("Test Building").build();
@@ -430,6 +433,8 @@ class CommonExpenseStatementServiceTest {
         CommonExpenseStatement statement = CommonExpenseStatement.builder()
                 .id(1)
                 .building(building)
+                .status(StatementStatus.DRAFT)
+                .allocations(new ArrayList<>())
                 .items(new ArrayList<>(List.of(
                         CommonExpenseItem.builder().category(ExpenseCategory.COMMON).price(BigDecimal.valueOf(50)).descriptionItem("Old").build()
                 )))
@@ -574,4 +579,10 @@ class CommonExpenseStatementServiceTest {
 
         assertThat(result.getCode()).isEqualTo("FOUND");
     }
+    private com.buildingmanager.notificationPreference.NotificationPreferenceService preferenceServiceForTests(){
+        var preferences=org.mockito.Mockito.mock(com.buildingmanager.notificationPreference.NotificationPreferenceService.class,org.mockito.Answers.RETURNS_DEEP_STUBS);
+        org.mockito.Mockito.lenient().when(preferences.getPreferencesForUser(org.mockito.ArgumentMatchers.anyInt()).getAppForStatementIssued()).thenReturn(true);
+        return preferences;
+    }
+
 }

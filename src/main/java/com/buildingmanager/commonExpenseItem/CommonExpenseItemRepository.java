@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public interface CommonExpenseItemRepository extends JpaRepository<CommonExpenseItem, Integer> {
+    boolean existsByReceipt_IdAndStatement_StatusNot(java.util.UUID receiptId, com.buildingmanager.commonExpenseStatement.StatementStatus status);
     List<CommonExpenseItem> findByStatementIdAndActiveTrue(Integer statementId);
 
 

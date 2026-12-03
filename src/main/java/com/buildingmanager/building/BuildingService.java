@@ -60,6 +60,7 @@ public class BuildingService {
     private final BuildingPermissionService buildingPermissionService;
     private final UserBuildingPermissionRepository userBuildingPermissionRepository;
     private final Validator validator;
+    private final com.buildingmanager.subscription.SubscriptionEntitlementService entitlements;
 
     private static final Set<String> ALLOWED_IMAGE_EXTENSIONS = Set.of("jpg", "jpeg", "png", "webp");
 
@@ -73,6 +74,8 @@ public class BuildingService {
     @Auditable(action = AuditAction.CREATE)
     public Integer createSelfManaged(BuildingRequest request, Authentication connectedUser) {
         User currentUser = (User) connectedUser.getPrincipal();
+
+        entitlements.assertBuildingCapacity(currentUser, false, 1);
 
         Building building = buildingMapper.toBuilding(request);
         building.setBuildingCode(generateBuildingCode());
@@ -115,6 +118,8 @@ public class BuildingService {
             throw new AccessDeniedException("Ο PropertyManager πρέπει πρώτα να έχει εταιρία.");
         }
 
+        entitlements.assertBuildingCapacity(currentUser, true, 1);
+
         Building building = buildingMapper.toBuilding(request);
         building.setBuildingCode(generateBuildingCode());
 
@@ -153,6 +158,7 @@ public class BuildingService {
             errors.add(new BulkBuildingValidationException.Error(0, "rows", "Provide between 1 and 500 rows"));
             throw new BulkBuildingValidationException(errors);
         }
+        entitlements.assertBuildingCapacity(user, true, requests.size());
         Map<List<String>, Integer> addresses = new HashMap<>();
         for (int i = 0; i < requests.size(); i++) {
             BuildingRequest r = requests.get(i);
@@ -223,6 +229,8 @@ public class BuildingService {
         if (currentUser.getCompany() == null) {
             throw new AccessDeniedException("Ο PropertyManager πρέπει πρώτα να έχει εταιρία.");
         }
+
+        entitlements.assertBuildingCapacity(currentUser, true, 1);
 
         Building building = buildingMapper.toBuilding(request);
         building.setBuildingCode(generateBuildingCode());
@@ -346,6 +354,7 @@ public class BuildingService {
             throw new AccessDeniedException("Δεν έχεις πλήρη δικαιώματα διαχείρισης αυτής της πολυκατοικίας");
         }
 
+        if (active && !building.isActive()) entitlements.assertReactivationCapacity(building);
         building.setActive(active);
         building.setEnable(active);
         buildingRepository.save(building);

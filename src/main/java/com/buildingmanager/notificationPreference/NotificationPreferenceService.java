@@ -75,6 +75,21 @@ public class NotificationPreferenceService {
     }
 
     private NotificationPreferenceDTO mapToDto(NotificationPreference p) {
+        if (p.getEmailForStatementIssued() == null) p.setEmailForStatementIssued(true);
+        if (p.getEmailForNewPoll() == null) p.setEmailForNewPoll(false);
+        if (p.getEmailForNewAnnouncement() == null) p.setEmailForNewAnnouncement(false);
+        if (p.getEmailForAddedToBuilding() == null) p.setEmailForAddedToBuilding(true);
+        if (p.getAppForStatementIssued() == null) p.setAppForStatementIssued(true);
+        if (p.getAppForNewPoll() == null) p.setAppForNewPoll(true);
+        if (p.getAppForNewAnnouncement() == null) p.setAppForNewAnnouncement(true);
+        if (p.getAppForAddedToBuilding() == null) p.setAppForAddedToBuilding(true);
+        if (p.getAppForJoinRequest() == null) p.setAppForJoinRequest(true);
+        if (p.getAppForMemberLeave() == null) p.setAppForMemberLeave(true);
+        if (p.getAppForPaymentCompleted() == null) p.setAppForPaymentCompleted(false);
+        if (p.getSmsForStatementIssued() == null) p.setSmsForStatementIssued(false);
+        if (p.getSmsForNewPoll() == null) p.setSmsForNewPoll(false);
+        if (p.getSmsForNewAnnouncement() == null) p.setSmsForNewAnnouncement(false);
+        if (p.getSmsForAddedToBuilding() == null) p.setSmsForAddedToBuilding(false);
         return NotificationPreferenceDTO.builder()
                 .userId(p.getUser().getId())
                 .emailForStatementIssued(p.getEmailForStatementIssued())

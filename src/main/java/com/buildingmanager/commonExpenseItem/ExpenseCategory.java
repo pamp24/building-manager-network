@@ -5,6 +5,7 @@ public enum ExpenseCategory {
     HEATING,      // θέρμανση
     ELEVATOR,     // ασανσέρ
     EQUAL,        // εξίσου σε όλα τα διαμερίσματα
+    AUTONOMY,
     BOILER,
     SPECIAL,      // ειδικές δαπάνες
     OWNERS,       // μόνο ιδιοκτήτες

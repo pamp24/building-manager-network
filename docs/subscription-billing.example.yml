@@ -1,0 +1,19 @@
+# Load as a private additional Spring configuration file. Leave disabled until sandbox verification.
+subscription-billing:
+  viva-enabled: false
+  paypal-enabled: false
+  frontend-url: http://localhost:4200
+  viva-api: https://demo-api.vivapayments.com
+  viva-accounts: https://demo-accounts.vivapayments.com
+  viva-legacy: https://demo.vivapayments.com
+  viva-checkout: https://demo.vivapayments.com/web/checkout
+  viva-client-id: ${OIKIO_VIVA_CLIENT_ID:}
+  viva-client-secret: ${OIKIO_VIVA_CLIENT_SECRET:}
+  viva-merchant-id: ${OIKIO_VIVA_MERCHANT_ID:}
+  viva-api-key: ${OIKIO_VIVA_API_KEY:}
+  viva-source-code: ${OIKIO_VIVA_SOURCE_CODE:}
+  viva-webhook-key: ${OIKIO_VIVA_WEBHOOK_KEY:}
+  paypal-api: https://api-m.sandbox.paypal.com
+  paypal-client-id: ${OIKIO_PAYPAL_CLIENT_ID:}
+  paypal-client-secret: ${OIKIO_PAYPAL_CLIENT_SECRET:}
+  paypal-webhook-id: ${OIKIO_PAYPAL_WEBHOOK_ID:}

@@ -55,6 +55,7 @@ public class CommonExpenseAllocation extends BaseEntity {
     private PaymentMethod paymentMethod;
 
 
+    @Builder.Default
     private boolean active = true;
 
     @ManyToOne

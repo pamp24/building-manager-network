@@ -10,6 +10,8 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public interface CommonExpenseStatementRepository extends JpaRepository<CommonExpenseStatement, Integer> {
+    java.util.Optional<CommonExpenseStatement> findByIssueRequestKey(java.util.UUID key);
+
 
     @Query("SELECT MAX(s.sequenceNumber) FROM CommonExpenseStatement s WHERE s.building.id = :buildingId")
     Integer findMaxSequenceByBuilding(@Param("buildingId") Integer buildingId);

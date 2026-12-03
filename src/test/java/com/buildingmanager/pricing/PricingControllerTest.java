@@ -68,7 +68,7 @@ class PricingControllerTest {
 
     @Test
     void rejectsInvalidRequestsAndLimits() throws Exception {
-        var mvc = MockMvcBuilders.standaloneSetup(controller).build();
+        var mvc = MockMvcBuilders.standaloneSetup(controller).setCustomHandlerMapping(()->{var mapping=new org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping();mapping.setPathPrefixes(java.util.Map.of("/api/v1",clazz->clazz.isAnnotationPresent(org.springframework.web.bind.annotation.RestController.class)));return mapping;}).build();
         for (String body : new String[]{
                 "{\"planId\":\"UNKNOWN\",\"buildings\":1,\"apartments\":1}",
                 "{\"planId\":\"INDIVIDUAL_FREE\",\"buildings\":1,\"apartments\":6}",
