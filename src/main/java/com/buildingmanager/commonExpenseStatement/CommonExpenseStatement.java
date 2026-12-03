@@ -24,6 +24,9 @@ import java.util.List;
 public class CommonExpenseStatement extends BaseEntity {
 
     private String code;
+    @Enumerated(EnumType.STRING) private com.buildingmanager.finance.TreasuryModels.Account expenseAccount;
+    @Column(unique=true) private java.util.UUID issueRequestKey;
+    @Column(length=64) private String issueFingerprint;
     private String type;
     private String month;
 

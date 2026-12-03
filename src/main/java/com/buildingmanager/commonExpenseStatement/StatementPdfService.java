@@ -543,6 +543,7 @@ public class StatementPdfService {
             case HEATING -> "ΘΕΡΜΑΝΣΗ";
             case ELEVATOR -> "ΑΣΑΝΣΕΡ";
             case EQUAL -> "ΔΑΠΑΝΕΣ ΣΕ ΙΣΑ ΜΕΡΗ";
+            case AUTONOMY -> "Αυτόνομη θέρμανση";
             case BOILER -> "BOILER";
             case SPECIAL -> "ΕΙΔΙΚΕΣ ΔΑΠΑΝΕΣ";
             case OWNERS -> "ΙΔΙΟΚΤΗΤΩΝ";

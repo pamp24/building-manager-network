@@ -47,7 +47,7 @@ class ApartmentServiceTest {
     void setUp() {
         service = new ApartmentService(
                 buildingRepository, apartmentMapper, apartmentRepository,
-                userRepository, inviteRepository, buildingPermissionService
+                userRepository, inviteRepository, buildingPermissionService, org.mockito.Mockito.mock(com.buildingmanager.subscription.SubscriptionEntitlementService.class)
         );
 
         manager = User.builder().id(1).firstName("Bob").lastName("Manager").build();

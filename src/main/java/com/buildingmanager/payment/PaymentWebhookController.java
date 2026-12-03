@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 public class PaymentWebhookController {
 
     private final StripePaymentService stripePaymentService;
-    private final VivaPaymentService vivaPaymentService;
+    private final com.buildingmanager.subscription.billing.BillingWebhookController billingWebhooks;
 
     @PostMapping("/stripe")
     public ResponseEntity<String> handleStripeWebhook(
@@ -24,10 +24,18 @@ public class PaymentWebhookController {
         return ResponseEntity.ok("OK");
     }
 
+    /** Compatibility URL: identical validation and dispatch to the canonical billing webhook. */
+    @GetMapping("/viva")
+    public java.util.Map<String,String> verifyVivaWebhook() { return billingWebhooks.verify(); }
+
     @PostMapping("/viva")
-    public ResponseEntity<String> handleVivaWebhook(@RequestParam("orderCode") String orderCode) {
-        log.debug("Received Viva Wallet webhook for orderCode={}", orderCode);
-        vivaPaymentService.handleWebhook(orderCode);
-        return ResponseEntity.ok("OK");
+    @ResponseStatus(org.springframework.http.HttpStatus.NO_CONTENT)
+    public void handleVivaWebhook(@RequestBody com.fasterxml.jackson.databind.JsonNode event) {
+        billingWebhooks.viva(event);
+    }
+    @PostMapping("/paypal")
+    @ResponseStatus(org.springframework.http.HttpStatus.NO_CONTENT)
+    public void handlePaypalWebhook(@RequestBody com.fasterxml.jackson.databind.JsonNode event, @RequestHeader java.util.Map<String,String> headers) {
+        billingWebhooks.paypal(event, headers);
     }
 }

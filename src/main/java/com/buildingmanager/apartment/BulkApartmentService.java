@@ -29,6 +29,7 @@ public class BulkApartmentService {
     private final ApartmentService validation;
     private final BuildingPermissionService permissions;
     private final Validator validator;
+    private final com.buildingmanager.subscription.SubscriptionEntitlementService entitlements;
 
     @Transactional
     public List<Integer> importApartments(Integer buildingId, List<ApartmentRequest> requests, Authentication auth) {
@@ -36,6 +37,7 @@ public class BulkApartmentService {
                 || !permissions.canManageBuilding(user, buildingId)) {
             throw new AccessDeniedException("Not authorized to manage this building");
         }
+        if (requests != null && !requests.isEmpty()) entitlements.assertApartmentCapacity(buildingId, requests.size());
         Building building = buildings.findByIdForUpdate(buildingId)
                 .orElseThrow(() -> new EntityNotFoundException("Building not found: " + buildingId));
         List<BulkApartmentValidationException.Error> errors = new ArrayList<>();

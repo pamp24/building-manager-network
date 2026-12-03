@@ -31,7 +31,7 @@ class SpecialExpenseTest {
     private final BuildingRepository buildings = mock(BuildingRepository.class);
     private final CommonExpenseStatementService service = new CommonExpenseStatementService(
             statements, apartments, allocations, mock(NotificationService.class), buildings, new ObjectMapper(),
-            mock(NotificationPreferenceService.class), mock(EmailService.class), mock(StatementPdfService.class));
+            mock(NotificationPreferenceService.class), mock(EmailService.class), mock(StatementPdfService.class), mock(com.buildingmanager.finance.TreasuryService.class), mock(com.buildingmanager.expenseReceipt.ExpenseReceiptService.class));
 
     private CommonExpenseStatement statement(List<Integer> selected) {
         Building building = Building.builder().id(1).build();

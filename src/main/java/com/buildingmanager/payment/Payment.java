@@ -23,6 +23,12 @@ public class Payment extends BaseEntity {
 
     private BigDecimal amount;
 
+    @Column(precision = 19, scale = 2)
+    private BigDecimal originalAmount;
+
+    @Column(unique = true)
+    private java.util.UUID requestKey;
+
     private LocalDateTime paymentDate;
 
     @Enumerated(EnumType.STRING)

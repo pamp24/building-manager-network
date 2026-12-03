@@ -44,11 +44,22 @@ public class PaymentService {
     private final UserRepository userRepository;
     private final CommonExpenseAllocationRepository commonExpenseAllocationRepository;
     private final ApartmentRepository apartmentRepository;
+    private final com.buildingmanager.finance.TreasuryService treasuryService;
 
     @Transactional
     @Auditable(action = AuditAction.PAYMENT)
     public PaymentDTO createPayment(PaymentRequest req) {
         log.debug("Received PaymentRequest: {}", req);
+        if (req.getPaymentMethod() == null || "CASH".equalsIgnoreCase(req.getPaymentMethod())) {
+            var payment = treasuryService.statementReceipt(req, org.springframework.security.core.context.SecurityContextHolder.getContext().getAuthentication());
+            PaymentDTO dto = new PaymentDTO();
+            dto.setId(payment.getId()); dto.setAmount(payment.getAmount()); dto.setPaymentDate(payment.getPaymentDate());
+            dto.setPaymentMethod(payment.getPaymentMethod()); dto.setReferenceNumber(payment.getReferenceNumber());
+            dto.setStatementId(payment.getStatement().getId());
+            dto.setUserId(payment.getUser() == null ? null : payment.getUser().getId());
+            dto.setUserFullName(payment.getUser() == null ? payment.getApartment().fullApartmentName() : payment.getUser().getFullName());
+            return dto;
+        }
 
         if (req.getStatementId() == null) {
             throw new IllegalArgumentException("StatementId is required");
@@ -123,48 +134,11 @@ public class PaymentService {
             throw new IllegalStateException("Το ποσό υπερβαίνει το οφειλόμενο υπόλοιπο.");
         }
 
-        //Εύρεση υπάρχουσας πληρωμής — προτίμησε το apartmentId για σωστή αντιστοίχιση πολυκατοικιών
-        Optional<Payment> existingPaymentOpt = Optional.empty();
-
-        if (apartment != null) {
-            existingPaymentOpt = paymentRepository.findTopByApartment_IdAndStatement_IdOrderByPaymentDateDesc(
-                    apartment.getId(), statement.getId());
-        } else if (user != null) {
-            existingPaymentOpt = Optional.ofNullable(
-                    paymentRepository.findTopByUser_IdAndStatement_IdOrderByPaymentDateDesc(
-                            user.getId(), statement.getId())
-            );
-        }
-
-        Payment payment;
-        if (existingPaymentOpt.isPresent()) {
-            //Ενημέρωση υπάρχουσας πληρωμής
-            payment = existingPaymentOpt.get();
-            log.debug("Updating existing payment");
-
-            BigDecimal current = Optional.ofNullable(payment.getAmount()).orElse(BigDecimal.ZERO);
-            payment.setAmount(current.add(reqAmount).setScale(2, RoundingMode.HALF_UP));
-
-            payment.setPaymentDate(LocalDateTime.now());
-            payment.setPaymentMethod(method);
-            payment.setReferenceNumber(req.getReferenceNumber());
-            if (gateway != null) payment.setGateway(gateway);
-
-        } else {
-            // Δημιουργία νέας πληρωμής
-            log.debug("Creating new payment");
-
-            payment = Payment.builder()
-                    .user(user)
-                    .apartment(apartment)
-                    .statement(statement)
-                    .amount(reqAmount.setScale(2, RoundingMode.HALF_UP))
-                    .paymentDate(LocalDateTime.now())
-                    .paymentMethod(method)
-                    .referenceNumber(req.getReferenceNumber())
-                    .gateway(gateway)
-                    .build();
-        }
+        // Each receipt retains its own payment method, amount and audit trail.
+        Payment payment = Payment.builder()
+            .user(user).apartment(apartment).statement(statement)
+            .amount(reqAmount.setScale(2, RoundingMode.HALF_UP)).originalAmount(reqAmount.setScale(2, RoundingMode.HALF_UP))
+            .paymentDate(LocalDateTime.now()).paymentMethod(method).referenceNumber(req.getReferenceNumber()).gateway(gateway).build();
 
         // Πάντα συνδέουμε το apartment για ασφάλεια
         if (apartment != null) {

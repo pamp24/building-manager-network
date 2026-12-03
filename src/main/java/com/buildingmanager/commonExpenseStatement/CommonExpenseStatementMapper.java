@@ -15,6 +15,8 @@ public class CommonExpenseStatementMapper {
         return CommonExpenseStatementDTO.builder()
                 .id(entity.getId())
                 .code(entity.getCode())
+                .expenseAccount(entity.getExpenseAccount())
+                .issueRequestKey(entity.getIssueRequestKey())
                 .type(entity.getType())
                 .month(entity.getMonth())
                 .startDate(entity.getStartDate())
@@ -45,6 +47,7 @@ public class CommonExpenseStatementMapper {
         CommonExpenseStatement entity = new CommonExpenseStatement();
         entity.setId(dto.getId());
         entity.setCode(dto.getCode());
+        entity.setExpenseAccount(dto.getExpenseAccount());entity.setIssueRequestKey(dto.getIssueRequestKey());
         entity.setType(dto.getType());
         entity.setMonth(dto.getMonth());
         entity.setStartDate(dto.getStartDate());
@@ -74,6 +77,9 @@ public class CommonExpenseStatementMapper {
     private static CommonExpenseItemDTO toItemDTO(CommonExpenseItem item) {
         return CommonExpenseItemDTO.builder()
                 .id(item.getId())
+                .expenseAccount(item.getExpenseAccount()!=null ? item.getExpenseAccount() : item.getStatement()!=null && item.getStatement().getExpenseAccount()!=null ? item.getStatement().getExpenseAccount() : com.buildingmanager.finance.TreasuryModels.Account.CASH)
+                .receiptId(item.getReceipt()==null ? null : item.getReceipt().getId())
+                .receiptName(item.getReceipt()==null ? null : item.getReceipt().getOriginalName())
                 .category(item.getCategory() != null ? item.getCategory().name() : null) // Enum -> String
                 .descriptionItem(item.getDescriptionItem())
                 .price(item.getPrice())
@@ -84,11 +90,17 @@ public class CommonExpenseStatementMapper {
     private static CommonExpenseItem toItemEntity(CommonExpenseItemDTO dto, CommonExpenseStatement statement) {
         return CommonExpenseItem.builder()
                 .id(dto.getId())
+                .expenseAccount(dto.getExpenseAccount()!=null ? dto.getExpenseAccount() : statement.getExpenseAccount()!=null ? statement.getExpenseAccount() : com.buildingmanager.finance.TreasuryModels.Account.CASH)
                 .category(dto.getCategory() != null ? ExpenseCategory.valueOf(dto.getCategory()) : null) // String -> Enum
                 .descriptionItem(dto.getDescriptionItem())
                 .price(dto.getPrice())
                 .selectedApartmentIds(dto.getSelectedApartmentIds() == null ? new ArrayList<>() : new ArrayList<>(dto.getSelectedApartmentIds()))
+                .receipt(receipt(dto.getReceiptId()))
                 .statement(statement)
                 .build();
     }
+    static com.buildingmanager.expenseReceipt.ExpenseReceipt receipt(java.util.UUID id){
+        if(id==null)return null;var receipt=new com.buildingmanager.expenseReceipt.ExpenseReceipt();receipt.setId(id);return receipt;
+    }
+
 }

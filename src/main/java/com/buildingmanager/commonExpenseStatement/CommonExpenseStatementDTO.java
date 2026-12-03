@@ -20,6 +20,8 @@ public class CommonExpenseStatementDTO {
 
     private Integer id;
     private String code;
+    private com.buildingmanager.finance.TreasuryModels.Account expenseAccount;
+    private java.util.UUID issueRequestKey;
     private String type;
     private String month;
     private LocalDateTime startDate;

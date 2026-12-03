@@ -40,7 +40,7 @@ class BuildingBulkTest {
     void setup() {
         service = new BuildingService(buildings, new BuildingMapper(), users, mock(ApartmentRepository.class), members,
                 roles, mock(BuildingPermissionService.class), mock(UserBuildingPermissionRepository.class),
-                Validation.buildDefaultValidatorFactory().getValidator());
+                Validation.buildDefaultValidatorFactory().getValidator(), mock(com.buildingmanager.subscription.SubscriptionEntitlementService.class));
         when(users.findById(42)).thenReturn(Optional.of(user));
         when(roles.findByName("PropertyManager")).thenReturn(Optional.of(role));
         when(buildings.save(any(Building.class))).thenAnswer(invocation -> {

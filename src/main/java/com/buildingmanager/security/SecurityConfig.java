@@ -52,6 +52,8 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/v1/pricing").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/v1/pricing/quote").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/v1/contact").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/billing/webhooks/viva", "/api/v1/payments/webhook/viva").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/v1/billing/webhooks/viva", "/api/v1/billing/webhooks/paypal", "/api/v1/payments/webhook/viva", "/api/v1/payments/webhook/paypal").permitAll()
 
                         // Public endpoints
                         .requestMatchers(

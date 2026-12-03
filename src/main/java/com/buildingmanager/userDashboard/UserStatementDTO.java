@@ -10,6 +10,7 @@ import java.time.LocalDate;
 public class UserStatementDTO {
 
     private Integer statementId;
+    private Integer apartmentId;
     private String month;
     private String code;
     private Double totalForBuilding;   // σύνολο statement

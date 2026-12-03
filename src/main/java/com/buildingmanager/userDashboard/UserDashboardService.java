@@ -580,7 +580,7 @@ public class UserDashboardService {
                 if (!shouldPay) continue;
 
                 BigDecimal a = alloc.getAmount() == null ? BigDecimal.ZERO : alloc.getAmount();
-                BigDecimal p = alloc.getPaidAmount() == null ? BigDecimal.ZERO : alloc.getPaidAmount();
+                BigDecimal p = alloc.getPaidAmount() == null ? (Boolean.TRUE.equals(alloc.getIsPaid()) ? a : BigDecimal.ZERO) : alloc.getPaidAmount();
 
                 totalForApt = totalForApt.add(a);
                 paidAmount  = paidAmount.add(p);
@@ -594,6 +594,7 @@ public class UserDashboardService {
             result.add(
                     UserStatementDTO.builder()
                             .statementId(s.getId())
+                            .apartmentId(apartment.getId())
                             .code(s.getCode())
                             .month(s.getMonth())
                             .totalForBuilding(s.getTotal() != null ? s.getTotal().doubleValue() : 0.0)

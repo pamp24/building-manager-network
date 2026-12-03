@@ -11,6 +11,17 @@ import java.util.List;
 import java.util.Optional;
 
 public interface PaymentRepository extends JpaRepository<Payment, Integer> {
+    Optional<Payment> findByRequestKey(java.util.UUID requestKey);
+    long countByStatement_IdAndApartment_Id(Integer statementId, Integer apartmentId);
+
+    @Query("""
+        select p from Payment p join fetch p.statement s join fetch p.apartment a
+        where s.building.id = :buildingId and p.paymentMethod = com.buildingmanager.payment.PaymentMethod.CASH
+          and p.createdDate >= :since and p.originalAmount is null and p.lastModifiedDate is null
+          and not exists (select e.id from TreasuryEntry e where e.payment.id = p.id)
+        order by p.id desc
+        """)
+    List<Payment> findUnrecordedCash(@Param("buildingId") Integer buildingId, @Param("since") LocalDateTime since);
 
     Optional<Payment> findTopByApartment_IdAndStatement_IdOrderByPaymentDateDesc(Integer apartmentId, Integer statementId);
 
